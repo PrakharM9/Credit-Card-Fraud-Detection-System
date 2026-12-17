@@ -1,0 +1,94 @@
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==========================================
+# Project Specific: Generated Files & Reports
+# ==========================================
+
+# Models (trained weights, checkpoints, pickles)
+models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# Generated Plots & Images
+plots/
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Generated Documents, Reports & Presentations
+*.docx
+*.pdf
+*.pptx
+*.ps1
+
+# PowerBI / Dashboard temp files
+*.pbix
+
+# ==========================================
+# Data (Uncomment if you don't want to commit data)
+# ==========================================
+# *.csv
+# *.xlsx
+# *.json
+# data/
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.*
+*.env
+
+# ==========================================
+# IDEs & Editors
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Logs & Temporaries
+# ==========================================
+*.log
+*.tmp
+*.temp
